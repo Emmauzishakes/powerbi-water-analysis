@@ -1,0 +1,7 @@
+# Ignore temporary files
+*.abf
+*.lock
+
+.work-folder-info
+ed252587-7bed-4b54-87a9-7b77fa0db831/
+*.tmp
